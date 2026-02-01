@@ -1,0 +1,245 @@
+.chord-table {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.chord-table h2 {
+  margin: 0 0 20px 0;
+  color: #e94560;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.chord-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.chord-legend .legend-item {
+  font-size: 0.85rem;
+  padding: 4px 12px;
+  border-radius: 12px;
+  color: white;
+}
+
+.chord-legend .legend-item.tonic {
+  background: #e94560;
+}
+
+.chord-legend .legend-item.subdominant {
+  background: #27ae60;
+}
+
+.chord-legend .legend-item.dominant {
+  background: #3498db;
+}
+
+/* Chord Cards */
+.chords-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.chord-card {
+  background: #0f3460;
+  border-radius: 12px;
+  padding: 16px;
+  border-left: 4px solid transparent;
+  transition: transform 0.2s ease;
+}
+
+.chord-card:hover {
+  transform: translateY(-3px);
+}
+
+.chord-card.tonic {
+  border-left-color: #e94560;
+}
+
+.chord-card.subdominant {
+  border-left-color: #27ae60;
+}
+
+.chord-card.dominant {
+  border-left-color: #3498db;
+}
+
+.chord-header {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.roman-numeral {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: white;
+}
+
+.chord-name {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.chord-details {
+  margin-bottom: 14px;
+}
+
+.chord-notes {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.chord-note {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: white;
+}
+
+.chord-quality {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 8px;
+}
+
+.function-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  padding: 3px 10px;
+  border-radius: 10px;
+  color: white;
+}
+
+.function-badge.tonic {
+  background: #e94560;
+}
+
+.function-badge.subdominant {
+  background: #27ae60;
+}
+
+.function-badge.dominant {
+  background: #3498db;
+}
+
+.chord-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.chord-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.chord-btn.play {
+  background: #e94560;
+  color: white;
+}
+
+.chord-btn.play:hover {
+  background: #f95570;
+}
+
+.chord-btn.arpeggio {
+  background: #9b59b6;
+  color: white;
+}
+
+.chord-btn.arpeggio:hover {
+  background: #a569c6;
+}
+
+/* Chord Table Grid */
+.chord-table-grid {
+  overflow-x: auto;
+}
+
+.chord-table-grid table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 500px;
+}
+
+.chord-table-grid th,
+.chord-table-grid td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.chord-table-grid th {
+  background: rgba(0, 0, 0, 0.3);
+  color: #888;
+  font-weight: 500;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.chord-table-grid td {
+  color: white;
+  font-size: 0.95rem;
+}
+
+.chord-table-grid tr.tonic {
+  background: rgba(233, 69, 96, 0.1);
+}
+
+.chord-table-grid tr.subdominant {
+  background: rgba(39, 174, 96, 0.1);
+}
+
+.chord-table-grid tr.dominant {
+  background: rgba(52, 152, 219, 0.1);
+}
+
+.chord-table-grid td.roman {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.chord-table-grid td.root {
+  font-weight: 600;
+}
+
+.chord-table-grid td.notes {
+  font-family: monospace;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+  .chords-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .chord-btn {
+    padding: 6px 8px;
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .chords-container {
+    grid-template-columns: 1fr;
+  }
+}

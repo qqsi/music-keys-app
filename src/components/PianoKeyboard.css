@@ -1,0 +1,183 @@
+.piano-keyboard {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.piano-keyboard h2 {
+  margin: 0 0 16px 0;
+  color: #e94560;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.keyboard-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.keyboard-legend .legend-item {
+  font-size: 0.85rem;
+  padding: 4px 12px;
+  border-radius: 12px;
+  color: white;
+}
+
+.keyboard-legend .legend-item.root {
+  background: #e94560;
+}
+
+.keyboard-legend .legend-item.fifth {
+  background: #3498db;
+}
+
+.keyboard-legend .legend-item.in-scale {
+  background: #27ae60;
+}
+
+.keyboard-container {
+  overflow-x: auto;
+  padding: 10px 0;
+}
+
+.keys-wrapper {
+  position: relative;
+  height: 180px;
+  min-width: 600px;
+  display: flex;
+}
+
+.piano-key {
+  position: relative;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 10px;
+  user-select: none;
+}
+
+.piano-key.white {
+  background: linear-gradient(180deg, #f8f8f8 0%, #e8e8e8 100%);
+  border: 1px solid #ccc;
+  border-radius: 0 0 6px 6px;
+  height: 100%;
+  z-index: 1;
+}
+
+.piano-key.white:hover {
+  background: linear-gradient(180deg, #fff 0%, #f0f0f0 100%);
+}
+
+.piano-key.white:active {
+  background: linear-gradient(180deg, #e0e0e0 0%, #d0d0d0 100%);
+}
+
+.piano-key.white .key-label {
+  color: #333;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.piano-key.black {
+  position: absolute;
+  background: linear-gradient(180deg, #333 0%, #111 100%);
+  height: 60%;
+  border-radius: 0 0 4px 4px;
+  z-index: 2;
+  top: 0;
+}
+
+.piano-key.black:hover {
+  background: linear-gradient(180deg, #444 0%, #222 100%);
+}
+
+.piano-key.black:active {
+  background: linear-gradient(180deg, #222 0%, #000 100%);
+}
+
+.piano-key.black .key-label {
+  color: #fff;
+  font-size: 9px;
+  font-weight: 500;
+}
+
+/* Highlighted keys */
+.piano-key.in-scale.white {
+  background: linear-gradient(180deg, #a8e6cf 0%, #88d8b0 100%);
+}
+
+.piano-key.in-scale.white:hover {
+  background: linear-gradient(180deg, #b8f6df 0%, #98e8c0 100%);
+}
+
+.piano-key.in-scale.black {
+  background: linear-gradient(180deg, #27ae60 0%, #1e8449 100%);
+}
+
+.piano-key.in-scale.black:hover {
+  background: linear-gradient(180deg, #2ecc71 0%, #27ae60 100%);
+}
+
+.piano-key.root.white {
+  background: linear-gradient(180deg, #f8b4c0 0%, #e94560 100%);
+}
+
+.piano-key.root.white:hover {
+  background: linear-gradient(180deg, #fcc4d0 0%, #f95570 100%);
+}
+
+.piano-key.root.black {
+  background: linear-gradient(180deg, #e94560 0%, #c73550 100%);
+}
+
+.piano-key.root.black:hover {
+  background: linear-gradient(180deg, #f95570 0%, #e94560 100%);
+}
+
+.piano-key.fifth.white {
+  background: linear-gradient(180deg, #a8d4f8 0%, #3498db 100%);
+}
+
+.piano-key.fifth.white:hover {
+  background: linear-gradient(180deg, #b8e4ff 0%, #5aaae0 100%);
+}
+
+.piano-key.fifth.black {
+  background: linear-gradient(180deg, #3498db 0%, #2980b9 100%);
+}
+
+.piano-key.fifth.black:hover {
+  background: linear-gradient(180deg, #5aaae0 0%, #3498db 100%);
+}
+
+.keyboard-hint {
+  text-align: center;
+  color: #888;
+  font-size: 0.9rem;
+  margin-top: 16px;
+  margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  .keys-wrapper {
+    height: 140px;
+  }
+
+  .piano-key.white .key-label {
+    font-size: 9px;
+  }
+
+  .piano-key.black .key-label {
+    font-size: 7px;
+  }
+
+  .keyboard-legend .legend-item {
+    font-size: 0.75rem;
+    padding: 3px 8px;
+  }
+}

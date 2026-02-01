@@ -1,0 +1,133 @@
+.circle-of-fifths {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.circle-of-fifths h2 {
+  margin: 0 0 16px 0;
+  color: #e94560;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.legend-item {
+  font-size: 0.85rem;
+  padding: 4px 12px;
+  border-radius: 12px;
+  color: white;
+}
+
+.legend-item.selected {
+  background: #e94560;
+}
+
+.legend-item.relative {
+  background: #9b59b6;
+}
+
+.legend-item.dominant {
+  background: #3498db;
+}
+
+.legend-item.subdominant {
+  background: #27ae60;
+}
+
+.circle-svg {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  display: block;
+}
+
+.bg-circle {
+  fill: none;
+  stroke: #2a2a4a;
+  stroke-width: 2;
+}
+
+.slice {
+  fill: #2a2a4a;
+  stroke: #1a1a2e;
+  stroke-width: 2;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.slice:hover {
+  fill: #3a3a5a;
+}
+
+.slice.selected {
+  fill: #e94560;
+}
+
+.slice.relative {
+  fill: #9b59b6;
+}
+
+.slice.dominant {
+  fill: #3498db;
+}
+
+.slice.subdominant {
+  fill: #27ae60;
+}
+
+.key-label {
+  font-size: 14px;
+  font-weight: 600;
+  fill: white;
+  text-anchor: middle;
+  dominant-baseline: middle;
+  cursor: pointer;
+  pointer-events: all;
+  user-select: none;
+}
+
+.major-label {
+  font-size: 15px;
+}
+
+.minor-label {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.center-circle {
+  fill: #0f3460;
+  stroke: #e94560;
+  stroke-width: 3;
+}
+
+.center-text {
+  font-size: 20px;
+  font-weight: 700;
+  fill: #e94560;
+  text-anchor: middle;
+  dominant-baseline: middle;
+}
+
+@media (max-width: 600px) {
+  .circle-svg {
+    max-width: 320px;
+  }
+
+  .legend {
+    justify-content: center;
+  }
+
+  .legend-item {
+    font-size: 0.75rem;
+    padding: 3px 8px;
+  }
+}
